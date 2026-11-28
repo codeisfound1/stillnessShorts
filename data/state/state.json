@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 3795.3032114911534,
-      "photo_pointer_index": 442,
+      "audio_pointer_sec": 3885.6689347474526,
+      "photo_pointer_index": 455,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7374,6 +7374,31 @@
           "uploaded": true,
           "photo_start_index": 435,
           "photo_end_index": 442
+        },
+        {
+          "index": 526,
+          "audio_start": 3795.303,
+          "audio_end": 3830.547,
+          "duration": 35.244,
+          "title": "Người Phật tử này đang đi tìm vụt lạc mới, hay đi tìm thế giới siêu hình trong các Pháp n…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_526.mp4",
+          "youtube_video_id": "4F11Abx5dks",
+          "youtube_url": "https://youtu.be/4F11Abx5dks",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Người Phật tử này đang đi tìm vụt lạc mới, hay đi tìm thế giới siêu hình trong các Pháp n…"
+        },
+        {
+          "index": 527,
+          "audio_start": 3830.547,
+          "audio_end": 3885.669,
+          "duration": 55.122,
+          "title": "Những pháp môn này mạo danh là pháp môn của Đạo Phật.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_527.mp4",
+          "youtube_video_id": "0bJsdpQJGJA",
+          "youtube_url": "https://youtu.be/0bJsdpQJGJA",
+          "uploaded": true,
+          "photo_start_index": 442,
+          "photo_end_index": 455
         }
       ]
     }
