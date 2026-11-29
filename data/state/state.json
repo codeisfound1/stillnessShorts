@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 3977.2393856670205,
-      "photo_pointer_index": 465,
+      "audio_pointer_sec": 4068.8474369206456,
+      "photo_pointer_index": 474,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7424,6 +7424,31 @@
           "uploaded": true,
           "photo_start_index": 455,
           "photo_end_index": 465
+        },
+        {
+          "index": 530,
+          "audio_start": 3977.239,
+          "audio_end": 4029.555,
+          "duration": 52.316,
+          "title": "Hình ảnh Tế Công, Phật Sống, và Phật Sống Cựu Kim Sơn đó là những tu sĩ ma quái.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_530.mp4",
+          "youtube_video_id": "lXWAI-_9Gok",
+          "youtube_url": "https://youtu.be/lXWAI-_9Gok",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Hình ảnh Tế Công, Phật Sống, và Phật Sống Cựu Kim Sơn đó là những tu sĩ ma quái."
+        },
+        {
+          "index": 531,
+          "audio_start": 4029.555,
+          "audio_end": 4068.847,
+          "duration": 39.292,
+          "title": "Họ đâu biết rằng sự sống chết, sự đau khổ của cuộc đời con người là do nhân quả, không th…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_531.mp4",
+          "youtube_video_id": "3cRDo5PSYek",
+          "youtube_url": "https://youtu.be/3cRDo5PSYek",
+          "uploaded": true,
+          "photo_start_index": 465,
+          "photo_end_index": 474
         }
       ]
     }
