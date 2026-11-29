@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 3885.6689347474526,
-      "photo_pointer_index": 455,
+      "audio_pointer_sec": 3977.2393856670205,
+      "photo_pointer_index": 465,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7399,6 +7399,31 @@
           "uploaded": true,
           "photo_start_index": 442,
           "photo_end_index": 455
+        },
+        {
+          "index": 528,
+          "audio_start": 3885.669,
+          "audio_end": 3939.574,
+          "duration": 53.905,
+          "title": "Trong các cõi tiên, cõi Phật, và làm những điều thần thông quái lạ khiến",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_528.mp4",
+          "youtube_video_id": "rTBnjEkM-6o",
+          "youtube_url": "https://youtu.be/rTBnjEkM-6o",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Trong các cõi tiên, cõi Phật, và làm những điều thần thông quái lạ khiến"
+        },
+        {
+          "index": 529,
+          "audio_start": 3939.574,
+          "audio_end": 3977.239,
+          "duration": 37.665,
+          "title": "Xem họ như Phật sống, như Thần Thánh Tiên đang sống tại thế vậy.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_529.mp4",
+          "youtube_video_id": "GZYgR-1ug7c",
+          "youtube_url": "https://youtu.be/GZYgR-1ug7c",
+          "uploaded": true,
+          "photo_start_index": 455,
+          "photo_end_index": 465
         }
       ]
     }
