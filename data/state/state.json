@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4068.8474369206456,
-      "photo_pointer_index": 474,
+      "audio_pointer_sec": 4156.196189886603,
+      "photo_pointer_index": 485,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7449,6 +7449,31 @@
           "uploaded": true,
           "photo_start_index": 465,
           "photo_end_index": 474
+        },
+        {
+          "index": 532,
+          "audio_start": 4068.847,
+          "audio_end": 4110.643,
+          "duration": 41.795,
+          "title": "Sự an lạc tiêu cực trong cuộc sống hoặc đi tìm thần thông phép lạ.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_532.mp4",
+          "youtube_video_id": "e4MFFOe6tIU",
+          "youtube_url": "https://youtu.be/e4MFFOe6tIU",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Sự an lạc tiêu cực trong cuộc sống hoặc đi tìm thần thông phép lạ."
+        },
+        {
+          "index": 533,
+          "audio_start": 4110.643,
+          "audio_end": 4156.196,
+          "duration": 45.553,
+          "title": "Quý vị",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_533.mp4",
+          "youtube_video_id": "YSpEbrxjSMo",
+          "youtube_url": "https://youtu.be/YSpEbrxjSMo",
+          "uploaded": true,
+          "photo_start_index": 474,
+          "photo_end_index": 485
         }
       ]
     }
