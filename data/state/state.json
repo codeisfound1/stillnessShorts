@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4263.199335638822,
-      "photo_pointer_index": 499,
+      "audio_pointer_sec": 4380.104722486082,
+      "photo_pointer_index": 512,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7599,6 +7599,31 @@
           "uploaded": true,
           "photo_start_index": 485,
           "photo_end_index": 499
+        },
+        {
+          "index": 536,
+          "audio_start": 4263.199,
+          "audio_end": 4323.196,
+          "duration": 59.997,
+          "title": "Như vậy, còn thì giờ đâu mà quý Thầy, quý cô tu hành.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_536.mp4",
+          "youtube_video_id": "cxmbFt8InwE",
+          "youtube_url": "https://youtu.be/cxmbFt8InwE",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Như vậy, còn thì giờ đâu mà quý Thầy, quý cô tu hành."
+        },
+        {
+          "index": 537,
+          "audio_start": 4323.196,
+          "audio_end": 4380.105,
+          "duration": 56.908,
+          "title": "Vì thế quý Thầy đã trở thành những công nhân viên chức của quý Phật tử mà không hề hay bi…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_537.mp4",
+          "youtube_video_id": "KE1IBei79O4",
+          "youtube_url": "https://youtu.be/KE1IBei79O4",
+          "uploaded": true,
+          "photo_start_index": 499,
+          "photo_end_index": 512
         }
       ]
     }
