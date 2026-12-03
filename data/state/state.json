@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4380.104722486082,
-      "photo_pointer_index": 512,
+      "audio_pointer_sec": 4451.3704791641085,
+      "photo_pointer_index": 520,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7624,6 +7624,31 @@
           "uploaded": true,
           "photo_start_index": 499,
           "photo_end_index": 512
+        },
+        {
+          "index": 538,
+          "audio_start": 4380.105,
+          "audio_end": 4412.857,
+          "duration": 32.752,
+          "title": "Quý thầy, quý cô đã quên hết, chỉ còn biết làm danh làm lợi trên những đống kinh sách này.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_538.mp4",
+          "youtube_video_id": "e739Lqj1CMQ",
+          "youtube_url": "https://youtu.be/e739Lqj1CMQ",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Quý thầy, quý cô đã quên hết, chỉ còn biết làm danh làm lợi trên những đống kinh sách này."
+        },
+        {
+          "index": 539,
+          "audio_start": 4412.857,
+          "audio_end": 4451.37,
+          "duration": 38.514,
+          "title": "Đó là, quý thầy, quý cô",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_539.mp4",
+          "youtube_video_id": "heDBmDL5ORw",
+          "youtube_url": "https://youtu.be/heDBmDL5ORw",
+          "uploaded": true,
+          "photo_start_index": 512,
+          "photo_end_index": 520
         }
       ]
     }
