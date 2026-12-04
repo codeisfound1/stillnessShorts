@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4451.3704791641085,
-      "photo_pointer_index": 520,
+      "audio_pointer_sec": 4549.134751095205,
+      "photo_pointer_index": 529,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7649,6 +7649,31 @@
           "uploaded": true,
           "photo_start_index": 512,
           "photo_end_index": 520
+        },
+        {
+          "index": 540,
+          "audio_start": 4451.37,
+          "audio_end": 4506.985,
+          "duration": 55.615,
+          "title": "Bởi vậy, Phật giáo ngày nay không người tu chứng",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_540.mp4",
+          "youtube_video_id": "dsvR8w3Y_X4",
+          "youtube_url": "https://youtu.be/dsvR8w3Y_X4",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Bởi vậy, Phật giáo ngày nay không người tu chứng"
+        },
+        {
+          "index": 541,
+          "audio_start": 4506.985,
+          "audio_end": 4549.135,
+          "duration": 42.149,
+          "title": "Nếu muốn tu giải thoát, thì quý vị phải đến chùa, tu hành hẳn hòi, Chứ không phải đi lang…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_541.mp4",
+          "youtube_video_id": "_NVdIk7-384",
+          "youtube_url": "https://youtu.be/_NVdIk7-384",
+          "uploaded": true,
+          "photo_start_index": 520,
+          "photo_end_index": 529
         }
       ]
     }
