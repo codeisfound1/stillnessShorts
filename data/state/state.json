@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4549.134751095205,
-      "photo_pointer_index": 529,
+      "audio_pointer_sec": 4633.530591836389,
+      "photo_pointer_index": 541,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7674,6 +7674,31 @@
           "uploaded": true,
           "photo_start_index": 520,
           "photo_end_index": 529
+        },
+        {
+          "index": 542,
+          "audio_start": 4549.135,
+          "audio_end": 4585.378,
+          "duration": 36.243,
+          "title": "Dùng tiền bạc của mình để an ủi tinh thần mình mà biến Phật giáo thành thần giáo, ông Phậ…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_542.mp4",
+          "youtube_video_id": "fB6IqteO4Go",
+          "youtube_url": "https://youtu.be/fB6IqteO4Go",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Dùng tiền bạc của mình để an ủi tinh thần mình mà biến Phật giáo thành thần giáo, ông Phậ…"
+        },
+        {
+          "index": 543,
+          "audio_start": 4585.378,
+          "audio_end": 4633.531,
+          "duration": 48.153,
+          "title": "Quý vị đến chùa cốt là để học những lời vàng ngọc của Phật, để tu tập giải thoát thân tâm…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_543.mp4",
+          "youtube_video_id": "q1-20_soWTc",
+          "youtube_url": "https://youtu.be/q1-20_soWTc",
+          "uploaded": true,
+          "photo_start_index": 529,
+          "photo_end_index": 541
         }
       ]
     }
