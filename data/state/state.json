@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4633.530591836389,
-      "photo_pointer_index": 541,
+      "audio_pointer_sec": 4743.383790911907,
+      "photo_pointer_index": 552,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7699,6 +7699,31 @@
           "uploaded": true,
           "photo_start_index": 529,
           "photo_end_index": 541
+        },
+        {
+          "index": 544,
+          "audio_start": 4633.531,
+          "audio_end": 4688.61,
+          "duration": 55.079,
+          "title": "Khi đi đến chùa,",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_544.mp4",
+          "youtube_video_id": "08-yo1SKTbY",
+          "youtube_url": "https://youtu.be/08-yo1SKTbY",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Khi đi đến chùa,"
+        },
+        {
+          "index": 545,
+          "audio_start": 4688.61,
+          "audio_end": 4743.384,
+          "duration": 54.774,
+          "title": "Khi đi đến chùa, đừng ỷ mình giàu sang có xe hơi, xe gắn máy, chạy đậu sát thềm chùa.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_545.mp4",
+          "youtube_video_id": "TMrUgf2HHy4",
+          "youtube_url": "https://youtu.be/TMrUgf2HHy4",
+          "uploaded": true,
+          "photo_start_index": 541,
+          "photo_end_index": 552
         }
       ]
     }
