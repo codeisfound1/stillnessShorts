@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4743.383790911907,
-      "photo_pointer_index": 552,
+      "audio_pointer_sec": 4819.764045643734,
+      "photo_pointer_index": 560,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7724,6 +7724,31 @@
           "uploaded": true,
           "photo_start_index": 541,
           "photo_end_index": 552
+        },
+        {
+          "index": 546,
+          "audio_start": 4743.384,
+          "audio_end": 4785.46,
+          "duration": 42.076,
+          "title": "Xà Thế đến thăm Đức Phật phải bỏ xe ở đầu rừng rồi đi bộ đến gặp Phật khi đi đến",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_546.mp4",
+          "youtube_video_id": "sjXFQZXxnoA",
+          "youtube_url": "https://youtu.be/sjXFQZXxnoA",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Xà Thế đến thăm Đức Phật phải bỏ xe ở đầu rừng rồi đi bộ đến gặp Phật khi đi đến"
+        },
+        {
+          "index": 547,
+          "audio_start": 4785.46,
+          "audio_end": 4819.764,
+          "duration": 34.304,
+          "title": "Chùa đừng ỷ có tiền là có tất cả đừng ỷ rằng mình có tiền quăng tiền ra là có đủ loại kin…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_547.mp4",
+          "youtube_video_id": "ZS5jNxA0S_A",
+          "youtube_url": "https://youtu.be/ZS5jNxA0S_A",
+          "uploaded": true,
+          "photo_start_index": 552,
+          "photo_end_index": 560
         }
       ]
     }
