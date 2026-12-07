@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 4933.319101097351,
-      "photo_pointer_index": 573,
+      "audio_pointer_sec": 5030.500903212186,
+      "photo_pointer_index": 582,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7774,6 +7774,31 @@
           "uploaded": true,
           "photo_start_index": 560,
           "photo_end_index": 573
+        },
+        {
+          "index": 550,
+          "audio_start": 4933.319,
+          "audio_end": 4988.366,
+          "duration": 55.047,
+          "title": "Cán phải sửa lại, ngược lại một tu sĩ nam hoặc một tu sĩ nam, cũng vậy, không được nang n…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_550.mp4",
+          "youtube_video_id": "K3gYYO_YPa8",
+          "youtube_url": "https://youtu.be/K3gYYO_YPa8",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Cán phải sửa lại, ngược lại một tu sĩ nam hoặc một tu sĩ nam, cũng vậy, không được nang n…"
+        },
+        {
+          "index": 551,
+          "audio_start": 4988.366,
+          "audio_end": 5030.501,
+          "duration": 42.135,
+          "title": "Ở trong nhà chúng ta sống như thế nào cũng được, nhưng chúng ta phải biết đó là những ngư…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_551.mp4",
+          "youtube_video_id": "asP5H1gFqqg",
+          "youtube_url": "https://youtu.be/asP5H1gFqqg",
+          "uploaded": true,
+          "photo_start_index": 573,
+          "photo_end_index": 582
         }
       ]
     }
