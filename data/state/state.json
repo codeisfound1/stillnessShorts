@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 5194.570239607936,
-      "photo_pointer_index": 604,
+      "audio_pointer_sec": 5277.493680380109,
+      "photo_pointer_index": 612,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7949,6 +7949,31 @@
           "uploaded": true,
           "photo_start_index": 592,
           "photo_end_index": 604
+        },
+        {
+          "index": 556,
+          "audio_start": 5194.57,
+          "audio_end": 5247.202,
+          "duration": 52.632,
+          "title": "Trong khi giới luật là ông thầy của quý vị.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_556.mp4",
+          "youtube_video_id": "w3DzITNhPCs",
+          "youtube_url": "https://youtu.be/w3DzITNhPCs",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Trong khi giới luật là ông thầy của quý vị."
+        },
+        {
+          "index": 557,
+          "audio_start": 5247.202,
+          "audio_end": 5277.494,
+          "duration": 30.291,
+          "title": "Chúng tôi sửa sai những điều mà quý vị đã không biết làm sai từ lâu.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_557.mp4",
+          "youtube_video_id": "JuwbpzVCE_E",
+          "youtube_url": "https://youtu.be/JuwbpzVCE_E",
+          "uploaded": true,
+          "photo_start_index": 604,
+          "photo_end_index": 612
         }
       ]
     }
