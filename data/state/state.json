@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 5380.123344591475,
-      "photo_pointer_index": 625,
+      "audio_pointer_sec": 5463.873314096026,
+      "photo_pointer_index": 634,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -7999,6 +7999,31 @@
           "uploaded": true,
           "photo_start_index": 612,
           "photo_end_index": 625
+        },
+        {
+          "index": 560,
+          "audio_start": 5380.123,
+          "audio_end": 5420.91,
+          "duration": 40.786,
+          "title": "Chúng tôi biết rằng, khi nói đến thiền đông độ là chạm đến thầy chúng tôi, nhưng chúng tô…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_560.mp4",
+          "youtube_video_id": "lEBagwWYcDw",
+          "youtube_url": "https://youtu.be/lEBagwWYcDw",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Chúng tôi biết rằng, khi nói đến thiền đông độ là chạm đến thầy chúng tôi, nhưng chúng tô…"
+        },
+        {
+          "index": 561,
+          "audio_start": 5420.91,
+          "audio_end": 5463.873,
+          "duration": 42.963,
+          "title": "Thầy chúng tôi luôn sáng suốt và thường để tâm theo dõi chúng tôi sẵn sàng giúp đỡ chúng…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_561.mp4",
+          "youtube_video_id": "dCc-rJrqv7I",
+          "youtube_url": "https://youtu.be/dCc-rJrqv7I",
+          "uploaded": true,
+          "photo_start_index": 625,
+          "photo_end_index": 634
         }
       ]
     }
