@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 5463.873314096026,
-      "photo_pointer_index": 634,
+      "audio_pointer_sec": 5557.137472736855,
+      "photo_pointer_index": 645,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8024,6 +8024,31 @@
           "uploaded": true,
           "photo_start_index": 625,
           "photo_end_index": 634
+        },
+        {
+          "index": 562,
+          "audio_start": 5463.873,
+          "audio_end": 5512.957,
+          "duration": 49.084,
+          "title": "Nay, dù gặp bao nhiêu cay đắng phũ phàng và",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_562.mp4",
+          "youtube_video_id": "GoTM7c6btNo",
+          "youtube_url": "https://youtu.be/GoTM7c6btNo",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Nay, dù gặp bao nhiêu cay đắng phũ phàng và"
+        },
+        {
+          "index": 563,
+          "audio_start": 5512.957,
+          "audio_end": 5557.137,
+          "duration": 44.18,
+          "title": "Chúng tôi biết rằng, thầy chúng tôi không bao giờ cố chấp, chịu khô cằn",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_563.mp4",
+          "youtube_video_id": "To3Q7qGS-wU",
+          "youtube_url": "https://youtu.be/To3Q7qGS-wU",
+          "uploaded": true,
+          "photo_start_index": 634,
+          "photo_end_index": 645
         }
       ]
     }
