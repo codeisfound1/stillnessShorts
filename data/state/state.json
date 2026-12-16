@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 5841.274287554656,
-      "photo_pointer_index": 676,
+      "audio_pointer_sec": 5912.031499613368,
+      "photo_pointer_index": 685,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8124,6 +8124,31 @@
           "uploaded": true,
           "photo_start_index": 662,
           "photo_end_index": 676
+        },
+        {
+          "index": 570,
+          "audio_start": 5841.274,
+          "audio_end": 5875.35,
+          "duration": 34.075,
+          "title": "Vì có hiểu Thầy như vậy nên chúng tôi không ngần ngại nói lên những điều mà chúng tôi đã…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_570.mp4",
+          "youtube_video_id": "9pwu7ETTCLY",
+          "youtube_url": "https://youtu.be/9pwu7ETTCLY",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Vì có hiểu Thầy như vậy nên chúng tôi không ngần ngại nói lên những điều mà chúng tôi đã…"
+        },
+        {
+          "index": 571,
+          "audio_start": 5875.35,
+          "audio_end": 5912.031,
+          "duration": 36.682,
+          "title": "Phật tử con đường tu theo Đạo Phật.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_571.mp4",
+          "youtube_video_id": "ZdkAlfYPPV4",
+          "youtube_url": "https://youtu.be/ZdkAlfYPPV4",
+          "uploaded": true,
+          "photo_start_index": 676,
+          "photo_end_index": 685
         }
       ]
     }
