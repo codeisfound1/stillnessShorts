@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 5988.860883086529,
-      "photo_pointer_index": 694,
+      "audio_pointer_sec": 6068.959635165363,
+      "photo_pointer_index": 703,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8274,6 +8274,31 @@
           "uploaded": true,
           "photo_start_index": 685,
           "photo_end_index": 694
+        },
+        {
+          "index": 574,
+          "audio_start": 5988.861,
+          "audio_end": 6032.409,
+          "duration": 43.548,
+          "title": "Thần Quang đáp: Bạch Hòa thượng, tâm con bất an, Bồ Đề Đạt Ma: ngươi lấy tâm ta an cho.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_574.mp4",
+          "youtube_video_id": "K8EKzWmiUwY",
+          "youtube_url": "https://youtu.be/K8EKzWmiUwY",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Thần Quang đáp: Bạch Hòa thượng, tâm con bất an, Bồ Đề Đạt Ma: ngươi lấy tâm ta an cho."
+        },
+        {
+          "index": 575,
+          "audio_start": 6032.409,
+          "audio_end": 6068.96,
+          "duration": 36.551,
+          "title": "Như vậy, Thần Quang đã ngộ Pháp An Tâm, tức là ngộ Phật Tánh, còn gọi là Kiến Tánh.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_575.mp4",
+          "youtube_video_id": "xVvMCl6cP18",
+          "youtube_url": "https://youtu.be/xVvMCl6cP18",
+          "uploaded": true,
+          "photo_start_index": 694,
+          "photo_end_index": 703
         }
       ]
     }
