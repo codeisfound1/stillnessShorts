@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6068.959635165363,
-      "photo_pointer_index": 703,
+      "audio_pointer_sec": 6165.629452214971,
+      "photo_pointer_index": 716,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8299,6 +8299,31 @@
           "uploaded": true,
           "photo_start_index": 694,
           "photo_end_index": 703
+        },
+        {
+          "index": 576,
+          "audio_start": 6068.96,
+          "audio_end": 6108.694,
+          "duration": 39.735,
+          "title": "Quý vị có hiểu pháp an tâm không?",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_576.mp4",
+          "youtube_video_id": "01RPMJtlM9A",
+          "youtube_url": "https://youtu.be/01RPMJtlM9A",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Quý vị có hiểu pháp an tâm không?"
+        },
+        {
+          "index": 577,
+          "audio_start": 6108.694,
+          "audio_end": 6165.629,
+          "duration": 56.935,
+          "title": "Tâm thì tâm không thấy đâu, nhưng khi khởi niệm thì liền có tâm, không niệm thì không tâm.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_577.mp4",
+          "youtube_video_id": "UlrGwToRKyU",
+          "youtube_url": "https://youtu.be/UlrGwToRKyU",
+          "uploaded": true,
+          "photo_start_index": 703,
+          "photo_end_index": 716
         }
       ]
     }
