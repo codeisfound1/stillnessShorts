@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6165.629452214971,
-      "photo_pointer_index": 716,
+      "audio_pointer_sec": 6266.896494503259,
+      "photo_pointer_index": 727,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8324,6 +8324,31 @@
           "uploaded": true,
           "photo_start_index": 703,
           "photo_end_index": 716
+        },
+        {
+          "index": 578,
+          "audio_start": 6165.629,
+          "audio_end": 6219.765,
+          "duration": 54.135,
+          "title": "Tâm không, tâm không, là tâm không phiền não, không phiền não, là tâm an ổn, tâm an ổn là…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_578.mp4",
+          "youtube_video_id": "NtZ0t1R-e8s",
+          "youtube_url": "https://youtu.be/NtZ0t1R-e8s",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Tâm không, tâm không, là tâm không phiền não, không phiền não, là tâm an ổn, tâm an ổn là…"
+        },
+        {
+          "index": 579,
+          "audio_start": 6219.765,
+          "audio_end": 6266.896,
+          "duration": 47.132,
+          "title": "Bát?",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_579.mp4",
+          "youtube_video_id": "Wryd5-93klM",
+          "youtube_url": "https://youtu.be/Wryd5-93klM",
+          "uploaded": true,
+          "photo_start_index": 716,
+          "photo_end_index": 727
         }
       ]
     }
