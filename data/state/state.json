@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6266.896494503259,
-      "photo_pointer_index": 727,
+      "audio_pointer_sec": 6347.231863568919,
+      "photo_pointer_index": 736,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8349,6 +8349,31 @@
           "uploaded": true,
           "photo_start_index": 716,
           "photo_end_index": 727
+        },
+        {
+          "index": 580,
+          "audio_start": 6266.896,
+          "audio_end": 6310.564,
+          "duration": 43.667,
+          "title": "Kinh này dạy chúng ta ở chỗ không trụ, không trụ tức là không niệm, không niệm tức là tâm…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_580.mp4",
+          "youtube_video_id": "UMnU3sWQ_Ic",
+          "youtube_url": "https://youtu.be/UMnU3sWQ_Ic",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Kinh này dạy chúng ta ở chỗ không trụ, không trụ tức là không niệm, không niệm tức là tâm…"
+        },
+        {
+          "index": 581,
+          "audio_start": 6310.564,
+          "audio_end": 6347.232,
+          "duration": 36.668,
+          "title": "An tâm tức là chẳng nghĩ thiện nghĩ ác, chẳng nghĩ thiện nghĩ ác tức là Bản Lai Diện Mục,…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_581.mp4",
+          "youtube_video_id": "rgw_F82bY0Y",
+          "youtube_url": "https://youtu.be/rgw_F82bY0Y",
+          "uploaded": true,
+          "photo_start_index": 727,
+          "photo_end_index": 736
         }
       ]
     }
