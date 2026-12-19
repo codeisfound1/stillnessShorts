@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6347.231863568919,
-      "photo_pointer_index": 736,
+      "audio_pointer_sec": 6434.876648844337,
+      "photo_pointer_index": 746,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8374,6 +8374,31 @@
           "uploaded": true,
           "photo_start_index": 727,
           "photo_end_index": 736
+        },
+        {
+          "index": 582,
+          "audio_start": 6347.232,
+          "audio_end": 6392.144,
+          "duration": 44.912,
+          "title": "Giáo đồng hành, thiền đông độ chia làm ba giai đoạn, 1 giai đoạn thứ nhất gọi là giai đoạ…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_582.mp4",
+          "youtube_video_id": "dBxLVehS3fk",
+          "youtube_url": "https://youtu.be/dBxLVehS3fk",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Giáo đồng hành, thiền đông độ chia làm ba giai đoạn, 1 giai đoạn thứ nhất gọi là giai đoạ…"
+        },
+        {
+          "index": 583,
+          "audio_start": 6392.144,
+          "audio_end": 6434.877,
+          "duration": 42.732,
+          "title": "Số đệ tử của Lâm Tế đến hư Vân Hòa thượng và La Hỏa thiền sư là giai đoạn cuối thiền.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_583.mp4",
+          "youtube_video_id": "kw2VubApKio",
+          "youtube_url": "https://youtu.be/kw2VubApKio",
+          "uploaded": true,
+          "photo_start_index": 736,
+          "photo_end_index": 746
         }
       ]
     }
