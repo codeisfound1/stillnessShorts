@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6434.876648844337,
-      "photo_pointer_index": 746,
+      "audio_pointer_sec": 6510.916130981189,
+      "photo_pointer_index": 756,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8399,6 +8399,31 @@
           "uploaded": true,
           "photo_start_index": 736,
           "photo_end_index": 746
+        },
+        {
+          "index": 584,
+          "audio_start": 6434.877,
+          "audio_end": 6467.059,
+          "duration": 32.182,
+          "title": "Tiệm tu,",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_584.mp4",
+          "youtube_video_id": "kONgvngQ_fk",
+          "youtube_url": "https://youtu.be/kONgvngQ_fk",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Tiệm tu,"
+        },
+        {
+          "index": 585,
+          "audio_start": 6467.059,
+          "audio_end": 6510.916,
+          "duration": 43.858,
+          "title": "Chỗ",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_585.mp4",
+          "youtube_video_id": "lbgbxJRD-10",
+          "youtube_url": "https://youtu.be/lbgbxJRD-10",
+          "uploaded": true,
+          "photo_start_index": 746,
+          "photo_end_index": 756
         }
       ]
     }
