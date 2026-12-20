@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6598.23222159127,
-      "photo_pointer_index": 767,
+      "audio_pointer_sec": 6674.625722151576,
+      "photo_pointer_index": 775,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8449,6 +8449,31 @@
           "uploaded": true,
           "photo_start_index": 756,
           "photo_end_index": 767
+        },
+        {
+          "index": 588,
+          "audio_start": 6598.232,
+          "audio_end": 6640.652,
+          "duration": 42.419,
+          "title": "Giữ tâm chẳng niệm thiện, niệm ác, còn gọi là chăn trâu, vọng tưởng hết gọi là hết chăn t…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_588.mp4",
+          "youtube_video_id": "PfhKzfGf4E8",
+          "youtube_url": "https://youtu.be/PfhKzfGf4E8",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Giữ tâm chẳng niệm thiện, niệm ác, còn gọi là chăn trâu, vọng tưởng hết gọi là hết chăn t…"
+        },
+        {
+          "index": 589,
+          "audio_start": 6640.652,
+          "audio_end": 6674.626,
+          "duration": 33.974,
+          "title": "Trong thời gian chúng tôi theo Thầy Tu học tại Thiền Viện Chân Không, Thầy chúng tôi",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_589.mp4",
+          "youtube_video_id": "eIaLxzd7fHQ",
+          "youtube_url": "https://youtu.be/eIaLxzd7fHQ",
+          "uploaded": true,
+          "photo_start_index": 767,
+          "photo_end_index": 775
         }
       ]
     }
