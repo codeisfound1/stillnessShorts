@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6674.625722151576,
-      "photo_pointer_index": 775,
+      "audio_pointer_sec": 6770.433701373346,
+      "photo_pointer_index": 788,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8474,6 +8474,31 @@
           "uploaded": true,
           "photo_start_index": 767,
           "photo_end_index": 775
+        },
+        {
+          "index": 590,
+          "audio_start": 6674.626,
+          "audio_end": 6717.629,
+          "duration": 43.003,
+          "title": "Dùng phép an tâm khai ngộ chúng tôi và dạy chúng tôi cách tu, biết vọng liền buông.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_590.mp4",
+          "youtube_video_id": "0N-v1eZLjFA",
+          "youtube_url": "https://youtu.be/0N-v1eZLjFA",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Dùng phép an tâm khai ngộ chúng tôi và dạy chúng tôi cách tu, biết vọng liền buông."
+        },
+        {
+          "index": 591,
+          "audio_start": 6717.629,
+          "audio_end": 6770.434,
+          "duration": 52.805,
+          "title": "Thứ 8 Người trâu đều mất Nhưng ở trạng thái hôn trầm thùy miên vô ký ngoan không đều có t…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_591.mp4",
+          "youtube_video_id": "HVLNkFN3csA",
+          "youtube_url": "https://youtu.be/HVLNkFN3csA",
+          "uploaded": true,
+          "photo_start_index": 775,
+          "photo_end_index": 788
         }
       ]
     }
