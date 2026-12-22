@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6961.1470490301,
-      "photo_pointer_index": 808,
+      "audio_pointer_sec": 7075.37796840457,
+      "photo_pointer_index": 821,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8649,6 +8649,31 @@
           "uploaded": true,
           "photo_start_index": 799,
           "photo_end_index": 808
+        },
+        {
+          "index": 596,
+          "audio_start": 6961.147,
+          "audio_end": 7020.902,
+          "duration": 59.755,
+          "title": "Đỉnh không vô biên sứ tưởng, định thức vô biên sứ tưởng, định vô sở hổ sứ tưởng, định phi…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_596.mp4",
+          "youtube_video_id": "w-zi_C_9MN4",
+          "youtube_url": "https://youtu.be/w-zi_C_9MN4",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Đỉnh không vô biên sứ tưởng, định thức vô biên sứ tưởng, định vô sở hổ sứ tưởng, định phi…"
+        },
+        {
+          "index": 597,
+          "audio_start": 7020.902,
+          "audio_end": 7075.378,
+          "duration": 54.476,
+          "title": "Mà quý vị sợ tu giới luật thì quý vị tu cái gì?",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_597.mp4",
+          "youtube_video_id": "4QhkCg8lt1k",
+          "youtube_url": "https://youtu.be/4QhkCg8lt1k",
+          "uploaded": true,
+          "photo_start_index": 808,
+          "photo_end_index": 821
         }
       ]
     }
