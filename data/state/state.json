@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 6868.364131361292,
-      "photo_pointer_index": 799,
+      "audio_pointer_sec": 6961.1470490301,
+      "photo_pointer_index": 808,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8624,6 +8624,31 @@
           "uploaded": true,
           "photo_start_index": 788,
           "photo_end_index": 799
+        },
+        {
+          "index": 594,
+          "audio_start": 6868.364,
+          "audio_end": 6924.781,
+          "duration": 56.416,
+          "title": "Giới luật của Phật mới hàng phục được nó.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_594.mp4",
+          "youtube_video_id": "8cKfVilIvzs",
+          "youtube_url": "https://youtu.be/8cKfVilIvzs",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Giới luật của Phật mới hàng phục được nó."
+        },
+        {
+          "index": 595,
+          "audio_start": 6924.781,
+          "audio_end": 6961.147,
+          "duration": 36.367,
+          "title": "Người ta đi tìm định, ngoài Giới luật thì không bao giờ có định chân chính, chỉ có những…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_595.mp4",
+          "youtube_video_id": "vqqc7FZUzuk",
+          "youtube_url": "https://youtu.be/vqqc7FZUzuk",
+          "uploaded": true,
+          "photo_start_index": 799,
+          "photo_end_index": 808
         }
       ]
     }
