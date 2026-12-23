@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7157.426725416383,
-      "photo_pointer_index": 829,
+      "audio_pointer_sec": 7246.9849502976485,
+      "photo_pointer_index": 840,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8699,6 +8699,31 @@
           "uploaded": true,
           "photo_start_index": 821,
           "photo_end_index": 829
+        },
+        {
+          "index": 600,
+          "audio_start": 7157.427,
+          "audio_end": 7195.577,
+          "duration": 38.15,
+          "title": "Cho nên người ta thường bảo, ham ăn, ham ngủ, nghĩa là ăn nhiều phải ngủ nhiều.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_600.mp4",
+          "youtube_video_id": "YmMOmqkZ3Lc",
+          "youtube_url": "https://youtu.be/YmMOmqkZ3Lc",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Cho nên người ta thường bảo, ham ăn, ham ngủ, nghĩa là ăn nhiều phải ngủ nhiều."
+        },
+        {
+          "index": 601,
+          "audio_start": 7195.577,
+          "audio_end": 7246.985,
+          "duration": 51.408,
+          "title": "Ở đây chỉ ăn một bữa, không ăn uống lặt vặt, vậy mà có người sợ mất sức khỏe.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_601.mp4",
+          "youtube_video_id": "R6d7xVhxB0s",
+          "youtube_url": "https://youtu.be/R6d7xVhxB0s",
+          "uploaded": true,
+          "photo_start_index": 829,
+          "photo_end_index": 840
         }
       ]
     }
