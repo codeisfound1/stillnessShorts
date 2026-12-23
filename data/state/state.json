@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7075.37796840457,
-      "photo_pointer_index": 821,
+      "audio_pointer_sec": 7157.426725416383,
+      "photo_pointer_index": 829,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8674,6 +8674,31 @@
           "uploaded": true,
           "photo_start_index": 808,
           "photo_end_index": 821
+        },
+        {
+          "index": 598,
+          "audio_start": 7075.378,
+          "audio_end": 7125.029,
+          "duration": 49.651,
+          "title": "Khi hái sạch lá, quý vị tưởng không còn lá nữa.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_598.mp4",
+          "youtube_video_id": "CSxuLVXgwXM",
+          "youtube_url": "https://youtu.be/CSxuLVXgwXM",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Khi hái sạch lá, quý vị tưởng không còn lá nữa."
+        },
+        {
+          "index": 599,
+          "audio_start": 7125.029,
+          "audio_end": 7157.427,
+          "duration": 32.398,
+          "title": "Còn quý vị cố dừng tâm, giữ tâm, không cho niệm thiện, niệm ác, khởi, mà cứ luôn chạy the…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_599.mp4",
+          "youtube_video_id": "-7T2ZPdetLk",
+          "youtube_url": "https://youtu.be/-7T2ZPdetLk",
+          "uploaded": true,
+          "photo_start_index": 821,
+          "photo_end_index": 829
         }
       ]
     }
