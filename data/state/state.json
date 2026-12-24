@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7246.9849502976485,
-      "photo_pointer_index": 840,
+      "audio_pointer_sec": 7336.093479627908,
+      "photo_pointer_index": 848,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8724,6 +8724,31 @@
           "uploaded": true,
           "photo_start_index": 829,
           "photo_end_index": 840
+        },
+        {
+          "index": 602,
+          "audio_start": 7246.985,
+          "audio_end": 7302.778,
+          "duration": 55.794,
+          "title": "Đồ, tranh số 8, - Người trâu đều Quên.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_602.mp4",
+          "youtube_video_id": "IpvzNGP6O5o",
+          "youtube_url": "https://youtu.be/IpvzNGP6O5o",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Đồ, tranh số 8, - Người trâu đều Quên."
+        },
+        {
+          "index": 603,
+          "audio_start": 7302.778,
+          "audio_end": 7336.093,
+          "duration": 33.315,
+          "title": "Kinh Đại Thừa gọi là Thường Định, Đại Định.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_603.mp4",
+          "youtube_video_id": "ax6hoJWxFxk",
+          "youtube_url": "https://youtu.be/ax6hoJWxFxk",
+          "uploaded": true,
+          "photo_start_index": 840,
+          "photo_end_index": 848
         }
       ]
     }
