@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7508.609402016028,
-      "photo_pointer_index": 868,
+      "audio_pointer_sec": 7580.152958752716,
+      "photo_pointer_index": 875,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8799,6 +8799,31 @@
           "uploaded": true,
           "photo_start_index": 860,
           "photo_end_index": 868
+        },
+        {
+          "index": 608,
+          "audio_start": 7508.609,
+          "audio_end": 7546.61,
+          "duration": 38.001,
+          "title": "Phải biết xả bỏ tâm ác, phải biết từ bỏ tánh xấu, phải biết từ bỏ, bép xép nhiều chuyện,…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_608.mp4",
+          "youtube_video_id": "dvbqBf51Jeo",
+          "youtube_url": "https://youtu.be/dvbqBf51Jeo",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Phải biết xả bỏ tâm ác, phải biết từ bỏ tánh xấu, phải biết từ bỏ, bép xép nhiều chuyện,…"
+        },
+        {
+          "index": 609,
+          "audio_start": 7546.61,
+          "audio_end": 7580.153,
+          "duration": 33.542,
+          "title": "Sống độc cư, Phải biết tu tập đức hạnh giải thoát.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_609.mp4",
+          "youtube_video_id": "GkvwVEJdrlc",
+          "youtube_url": "https://youtu.be/GkvwVEJdrlc",
+          "uploaded": true,
+          "photo_start_index": 868,
+          "photo_end_index": 875
         }
       ]
     }
