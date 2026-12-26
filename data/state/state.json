@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7580.152958752716,
-      "photo_pointer_index": 875,
+      "audio_pointer_sec": 7669.147807042105,
+      "photo_pointer_index": 884,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8824,6 +8824,31 @@
           "uploaded": true,
           "photo_start_index": 868,
           "photo_end_index": 875
+        },
+        {
+          "index": 610,
+          "audio_start": 7580.153,
+          "audio_end": 7627.912,
+          "duration": 47.759,
+          "title": "Và Thiền Đông Độ.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_610.mp4",
+          "youtube_video_id": "97yexcsYums",
+          "youtube_url": "https://youtu.be/97yexcsYums",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Và Thiền Đông Độ."
+        },
+        {
+          "index": 611,
+          "audio_start": 7627.912,
+          "audio_end": 7669.148,
+          "duration": 41.236,
+          "title": "Ly dục là lìa tâm ham uống.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_611.mp4",
+          "youtube_video_id": "Iw01bEabCyM",
+          "youtube_url": "https://youtu.be/Iw01bEabCyM",
+          "uploaded": true,
+          "photo_start_index": 875,
+          "photo_end_index": 884
         }
       ]
     }
