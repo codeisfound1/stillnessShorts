@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7859.114401329345,
-      "photo_pointer_index": 908,
+      "audio_pointer_sec": 7959.579176517936,
+      "photo_pointer_index": 919,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8999,6 +8999,31 @@
           "uploaded": true,
           "photo_start_index": 896,
           "photo_end_index": 908
+        },
+        {
+          "index": 616,
+          "audio_start": 7859.114,
+          "audio_end": 7913.826,
+          "duration": 54.712,
+          "title": "Xưa Đức Thế Tôn đã nhập được các định tưởng, và nhập đến định cao nhất của tưởng là Phi T…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_616.mp4",
+          "youtube_video_id": "hjyeUKarn2w",
+          "youtube_url": "https://youtu.be/hjyeUKarn2w",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Xưa Đức Thế Tôn đã nhập được các định tưởng, và nhập đến định cao nhất của tưởng là Phi T…"
+        },
+        {
+          "index": 617,
+          "audio_start": 7913.826,
+          "audio_end": 7959.579,
+          "duration": 45.753,
+          "title": "Chỗ này thiền đông độ và Nhị thiền của Phật không thể tương ưng nhau được, cũng như kinh…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_617.mp4",
+          "youtube_video_id": "t4xgYT-Ihgo",
+          "youtube_url": "https://youtu.be/t4xgYT-Ihgo",
+          "uploaded": true,
+          "photo_start_index": 908,
+          "photo_end_index": 919
         }
       ]
     }
