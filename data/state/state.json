@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7751.366563998767,
-      "photo_pointer_index": 896,
+      "audio_pointer_sec": 7859.114401329345,
+      "photo_pointer_index": 908,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -8974,6 +8974,31 @@
           "uploaded": true,
           "photo_start_index": 884,
           "photo_end_index": 896
+        },
+        {
+          "index": 614,
+          "audio_start": 7751.367,
+          "audio_end": 7803.609,
+          "duration": 52.242,
+          "title": "Chỗ này, Tương ưng",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_614.mp4",
+          "youtube_video_id": "4DRmi4a9xuY",
+          "youtube_url": "https://youtu.be/4DRmi4a9xuY",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Chỗ này, Tương ưng"
+        },
+        {
+          "index": 615,
+          "audio_start": 7803.609,
+          "audio_end": 7859.114,
+          "duration": 55.506,
+          "title": "Xin lưu ý quý vị, khi chúng tôi diệt tầm tứ thì chúng tôi không mất.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_615.mp4",
+          "youtube_video_id": "LL5ggLIGc_k",
+          "youtube_url": "https://youtu.be/LL5ggLIGc_k",
+          "uploaded": true,
+          "photo_start_index": 896,
+          "photo_end_index": 908
         }
       ]
     }
