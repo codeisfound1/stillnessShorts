@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8053.13365357742,
-      "photo_pointer_index": 928,
+      "audio_pointer_sec": 8143.68477787649,
+      "photo_pointer_index": 937,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9049,6 +9049,31 @@
           "uploaded": true,
           "photo_start_index": 919,
           "photo_end_index": 928
+        },
+        {
+          "index": 620,
+          "audio_start": 8053.134,
+          "audio_end": 8104.369,
+          "duration": 51.236,
+          "title": "Và cách thức làm chủ bằng cách nào",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_620.mp4",
+          "youtube_video_id": "A9gWR3rElu0",
+          "youtube_url": "https://youtu.be/A9gWR3rElu0",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Và cách thức làm chủ bằng cách nào"
+        },
+        {
+          "index": 621,
+          "audio_start": 8104.369,
+          "audio_end": 8143.685,
+          "duration": 39.316,
+          "title": "Chúng tôi nhường lời lại cho tổ Bách Trượng trả lời quý vị.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_621.mp4",
+          "youtube_video_id": "WzFn_r8u2T0",
+          "youtube_url": "https://youtu.be/WzFn_r8u2T0",
+          "uploaded": true,
+          "photo_start_index": 928,
+          "photo_end_index": 937
         }
       ]
     }
