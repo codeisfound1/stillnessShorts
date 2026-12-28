@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 7959.579176517936,
-      "photo_pointer_index": 919,
+      "audio_pointer_sec": 8053.13365357742,
+      "photo_pointer_index": 928,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9024,6 +9024,31 @@
           "uploaded": true,
           "photo_start_index": 908,
           "photo_end_index": 919
+        },
+        {
+          "index": 618,
+          "audio_start": 7959.579,
+          "audio_end": 8017.752,
+          "duration": 58.173,
+          "title": "Kính thưa quý vị, chỗ vô phân biệt này không phải là chỗ vô tâm, vì cái biết vẫn còn, như…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_618.mp4",
+          "youtube_video_id": "Yb5tzVVt2vs",
+          "youtube_url": "https://youtu.be/Yb5tzVVt2vs",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Kính thưa quý vị, chỗ vô phân biệt này không phải là chỗ vô tâm, vì cái biết vẫn còn, như…"
+        },
+        {
+          "index": 619,
+          "audio_start": 8017.752,
+          "audio_end": 8053.134,
+          "duration": 35.381,
+          "title": "Mục Ngưu đồ cho tu đến chỗ này chưa xong còn tiến tu đến tranh 8, tranh 9 và tranh 10.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_619.mp4",
+          "youtube_video_id": "v5uxNVwczsU",
+          "youtube_url": "https://youtu.be/v5uxNVwczsU",
+          "uploaded": true,
+          "photo_start_index": 919,
+          "photo_end_index": 928
         }
       ]
     }
