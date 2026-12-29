@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8143.68477787649,
-      "photo_pointer_index": 937,
+      "audio_pointer_sec": 8215.589955282207,
+      "photo_pointer_index": 948,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9074,6 +9074,31 @@
           "uploaded": true,
           "photo_start_index": 928,
           "photo_end_index": 937
+        },
+        {
+          "index": 622,
+          "audio_start": 8143.685,
+          "audio_end": 8173.696,
+          "duration": 30.011,
+          "title": "Mọi vật, mọi hoàn cảnh, mọi sự việc xảy ra đều là không thật, đều là nguyễn giả.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_622.mp4",
+          "youtube_video_id": "sTtJG9H1rWE",
+          "youtube_url": "https://youtu.be/sTtJG9H1rWE",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Mọi vật, mọi hoàn cảnh, mọi sự việc xảy ra đều là không thật, đều là nguyễn giả."
+        },
+        {
+          "index": 623,
+          "audio_start": 8173.696,
+          "audio_end": 8215.59,
+          "duration": 41.894,
+          "title": "Thì chuyển nhân quả và làm chủ nhân quả",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_623.mp4",
+          "youtube_video_id": "kFNNYoQBJo8",
+          "youtube_url": "https://youtu.be/kFNNYoQBJo8",
+          "uploaded": true,
+          "photo_start_index": 937,
+          "photo_end_index": 948
         }
       ]
     }
