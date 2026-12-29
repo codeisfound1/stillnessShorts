@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8215.589955282207,
-      "photo_pointer_index": 948,
+      "audio_pointer_sec": 8309.491840022189,
+      "photo_pointer_index": 960,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9099,6 +9099,31 @@
           "uploaded": true,
           "photo_start_index": 937,
           "photo_end_index": 948
+        },
+        {
+          "index": 624,
+          "audio_start": 8215.59,
+          "audio_end": 8260.469,
+          "duration": 44.879,
+          "title": "Cùng hai đứa bé nhức răng ôm khóc, một đứa con nhà giàu, một đứa con nhà nghèo.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_624.mp4",
+          "youtube_video_id": "hqKSs2_TWUM",
+          "youtube_url": "https://youtu.be/hqKSs2_TWUM",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Cùng hai đứa bé nhức răng ôm khóc, một đứa con nhà giàu, một đứa con nhà nghèo."
+        },
+        {
+          "index": 625,
+          "audio_start": 8260.469,
+          "audio_end": 8309.492,
+          "duration": 49.023,
+          "title": "Như muốn chết hồi nào thì chết, muốn sống hồi nào thì sống, không có luật định mệnh hay l…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_625.mp4",
+          "youtube_video_id": "nKsSxvzATqM",
+          "youtube_url": "https://youtu.be/nKsSxvzATqM",
+          "uploaded": true,
+          "photo_start_index": 948,
+          "photo_end_index": 960
         }
       ]
     }
