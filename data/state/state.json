@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8309.491840022189,
-      "photo_pointer_index": 960,
+      "audio_pointer_sec": 8400.306056976213,
+      "photo_pointer_index": 973,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9124,6 +9124,31 @@
           "uploaded": true,
           "photo_start_index": 948,
           "photo_end_index": 960
+        },
+        {
+          "index": 626,
+          "audio_start": 8309.492,
+          "audio_end": 8344.281,
+          "duration": 34.789,
+          "title": "Hai thuyết định mệnh và thuyết nhân quả khác nhau chứ không giống nhau.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_626.mp4",
+          "youtube_video_id": "vItWDy55Hy4",
+          "youtube_url": "https://youtu.be/vItWDy55Hy4",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Hai thuyết định mệnh và thuyết nhân quả khác nhau chứ không giống nhau."
+        },
+        {
+          "index": 627,
+          "audio_start": 8344.281,
+          "audio_end": 8400.306,
+          "duration": 56.025,
+          "title": "Làm chủ sanh tử là làm chủ nghiệp, làm chủ nghiệp là xã lạc, xã khổ, xã niệm thanh tịnh X…",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_627.mp4",
+          "youtube_video_id": "0kTBBj8minI",
+          "youtube_url": "https://youtu.be/0kTBBj8minI",
+          "uploaded": true,
+          "photo_start_index": 960,
+          "photo_end_index": 973
         }
       ]
     }
