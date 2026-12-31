@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8573.13453219172,
-      "photo_pointer_index": 995,
+      "audio_pointer_sec": 8665.771961476274,
+      "photo_pointer_index": 1006,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9299,6 +9299,31 @@
           "uploaded": true,
           "photo_start_index": 986,
           "photo_end_index": 995
+        },
+        {
+          "index": 632,
+          "audio_start": 8573.135,
+          "audio_end": 8617.16,
+          "duration": 44.026,
+          "title": "Chỗ này không phải là vô tâm.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_632.mp4",
+          "youtube_video_id": "oHokCQ6l06s",
+          "youtube_url": "https://youtu.be/oHokCQ6l06s",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Chỗ này không phải là vô tâm."
+        },
+        {
+          "index": 633,
+          "audio_start": 8617.16,
+          "audio_end": 8665.772,
+          "duration": 48.612,
+          "title": "Tưởng tuệ là do từ trong",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_633.mp4",
+          "youtube_video_id": "Kb12CPMSViE",
+          "youtube_url": "https://youtu.be/Kb12CPMSViE",
+          "uploaded": true,
+          "photo_start_index": 995,
+          "photo_end_index": 1006
         }
       ]
     }
