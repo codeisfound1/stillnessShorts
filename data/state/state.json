@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8745.58382145536,
-      "photo_pointer_index": 1014,
+      "audio_pointer_sec": 8845.929769529224,
+      "photo_pointer_index": 1025,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9349,6 +9349,31 @@
           "uploaded": true,
           "photo_start_index": 1006,
           "photo_end_index": 1014
+        },
+        {
+          "index": 636,
+          "audio_start": 8745.584,
+          "audio_end": 8799.357,
+          "duration": 53.773,
+          "title": "Có thiền sư vượt sư.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_636.mp4",
+          "youtube_video_id": "IRYcBShWzz8",
+          "youtube_url": "https://youtu.be/IRYcBShWzz8",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Có thiền sư vượt sư."
+        },
+        {
+          "index": 637,
+          "audio_start": 8799.357,
+          "audio_end": 8845.93,
+          "duration": 46.573,
+          "title": "Đó là giai đoạn giữa thiền.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_637.mp4",
+          "youtube_video_id": "azU1NrYxat4",
+          "youtube_url": "https://youtu.be/azU1NrYxat4",
+          "uploaded": true,
+          "photo_start_index": 1014,
+          "photo_end_index": 1025
         }
       ]
     }
