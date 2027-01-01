@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8665.771961476274,
-      "photo_pointer_index": 1006,
+      "audio_pointer_sec": 8745.58382145536,
+      "photo_pointer_index": 1014,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9324,6 +9324,31 @@
           "uploaded": true,
           "photo_start_index": 995,
           "photo_end_index": 1006
+        },
+        {
+          "index": 634,
+          "audio_start": 8665.772,
+          "audio_end": 8714.565,
+          "duration": 48.793,
+          "title": "Thấy tâm không thật thì tâm dứt, thấy người không thật thì người quên.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_634.mp4",
+          "youtube_video_id": "e6zVOqvDwUQ",
+          "youtube_url": "https://youtu.be/e6zVOqvDwUQ",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Thấy tâm không thật thì tâm dứt, thấy người không thật thì người quên."
+        },
+        {
+          "index": 635,
+          "audio_start": 8714.565,
+          "audio_end": 8745.584,
+          "duration": 31.019,
+          "title": "Mà người ngộ đạo, ngộ được tâm, ngồi đạo tràng tu hành, chỉ có 84 người.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_635.mp4",
+          "youtube_video_id": "0KtL-jMz3ak",
+          "youtube_url": "https://youtu.be/0KtL-jMz3ak",
+          "uploaded": true,
+          "photo_start_index": 1006,
+          "photo_end_index": 1014
         }
       ]
     }
