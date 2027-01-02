@@ -322,8 +322,8 @@
     },
     "3087543c827ab6a1": {
       "video_pointer_sec": 0.0,
-      "audio_pointer_sec": 8845.929769529224,
-      "photo_pointer_index": 1025,
+      "audio_pointer_sec": 8921.340006212185,
+      "photo_pointer_index": 1035,
       "photo_order": [
         "image-1.jpg",
         "image-10.jpg",
@@ -9374,6 +9374,31 @@
           "uploaded": true,
           "photo_start_index": 1014,
           "photo_end_index": 1025
+        },
+        {
+          "index": 638,
+          "audio_start": 8845.93,
+          "audio_end": 8879.347,
+          "duration": 33.417,
+          "title": "Đoạn video số 638",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_638.mp4",
+          "youtube_video_id": "QEEPvWGUE_Q",
+          "youtube_url": "https://youtu.be/QEEPvWGUE_Q",
+          "uploaded": true,
+          "image_prompt": "A serene, no logo, no people, no text, no watermark, symbolic photograph representing the idea: Đoạn video số 638"
+        },
+        {
+          "index": 639,
+          "audio_start": 8879.347,
+          "audio_end": 8921.34,
+          "duration": 41.993,
+          "title": "Tu không có kết quả, người ta mới sinh ra nhiều pháp môn như vậy.",
+          "output_file": "/home/runner/work/stillnessShorts/stillnessShorts/data/output/short_639.mp4",
+          "youtube_video_id": "uEvstqEhh_c",
+          "youtube_url": "https://youtu.be/uEvstqEhh_c",
+          "uploaded": true,
+          "photo_start_index": 1025,
+          "photo_end_index": 1035
         }
       ]
     }
